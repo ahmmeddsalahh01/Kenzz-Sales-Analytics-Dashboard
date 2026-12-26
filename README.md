@@ -3,7 +3,7 @@
 ## Overview
 An interactive Power BI dashboard that analyzes the sales performance of a retail company across six pages: executive KPIs, products, discounts and pricing, regions, customers, and shipping operations. The goal is to show where the company makes and loses money and which actions would improve profitability.
 
-![Landing Page](images/Model_1.png)
+![Landing Page](images/Home_Page.png)
 
 ## Business Questions
 1. How are total sales, profit, and profit margin performing, and how do they change month to month?
@@ -26,32 +26,32 @@ An interactive Power BI dashboard that analyzes the sales performance of a retai
 ### 1. Executive Overview
 KPI cards for Total Sales, AOV, Profit Margin, Total Orders, Total Customers, and Total Profit, plus a monthly sales trend.
 
-![Executive Overview](images/Model_1.png)
+![Executive Overview](images/Executive_Overview.png)
 
 ### 2. Product Performance
 Total profit by sub-category, and sales by product category and product container.
 
-![Product Performance](images/Model_1.png)
+![Product Performance](images/Product_Performance.png)
 
 ### 3. Discounts and Pricing
 Very high discount orders and profit, sales, profit, and margin by unit price band, and profit margin by discount level.
 
-![Discounts and Pricing](images/Model_1.png)
+![Discounts and Pricing](images/Discounts_and_Pricing.png)
 
 ### 4. Regional Performance
 Sales by state or province, region, and manager.
 
-![Regional Performance](images/Model_1.png)
+![Regional Performance](images/Regional_Performance.png)
 
 ### 5. Customer Analysis
 Total customers, orders, AOV, loss-making customers, sales by customer segment, and the top 10 customers by sales.
 
-![Customer Analysis](images/Model_1.png)
+![Customer Analysis](images/Customer_Analysis.png)
 
 ### 6. Shipping and Operations
 Average shipment duration by ship mode and order priority, sales by ship mode, and shipping cost by product category.
 
-![Shipping and Operations](images/Model_1.png)
+![Shipping and Operations](images/Shipping_and_Operations.png)
 
 ## Key Findings
 
